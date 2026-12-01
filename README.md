@@ -9,7 +9,7 @@ My python and C project and python programs of (functions, dictionary,tuples)
 [View C Project].https://github.com/Ds-anas/Mini-grocery-store-c-program-.git
 
 ## 3. Python Programs
-[Functions, Dictionary and Tuples](PYTHON_PROGRAMS_FOLDER_LINK)
+[Functions, Dictionary and Tuples]. https://github.com/Ds-anas/Collection-in-python.git
 
 ---
 Created by Anas Khan  
