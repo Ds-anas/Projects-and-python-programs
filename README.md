@@ -3,7 +3,7 @@ My python and C project and python programs of (functions, dictionary,tuples)
 # My Programming Projects
 
 ## 1. Python Project - Mini-Grocery-Store
-[View Live Project](YOUR_STREAMLIT_LINK)
+[View Live Project].https://mini-grocery-store.streamlit.app/
 
 ## 2. C Programming Project
 [View C Project](C_PROJECT_FOLDER_LINK)
