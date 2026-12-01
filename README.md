@@ -6,7 +6,7 @@ My python and C project and python programs of (functions, dictionary,tuples)
 [View Live Project].https://mini-grocery-store.streamlit.app/
 
 ## 2. C Programming Project
-[View C Project](C_PROJECT_FOLDER_LINK)
+[View C Project].https://github.com/Ds-anas/Mini-grocery-store-c-program-.git
 
 ## 3. Python Programs
 [Functions, Dictionary and Tuples](PYTHON_PROGRAMS_FOLDER_LINK)
